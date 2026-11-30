@@ -1,4 +1,4 @@
-// One-Line Tech Roast — "Nightmare Marathon"
+// One-Line Tech Roast — "The Holiday Bill"
 // Writes a single roast line to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR).
 // Gate (competition.yaml): UTF-8 text of 1 to 160 characters, not only white space.
 
@@ -6,7 +6,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "My smartwatch logged 400 calories burned while I slept \u2014 it had mistaken my nightmares for a marathon.";
+  "The cloud billed me $0.0001 per request \u2014 then charged $3,842 for the month I spent on holiday, doing nothing.";
 
 // Gate (competition.yaml): UTF-8 text of 1 to 160 characters, not only white space.
 // The 160 cap is this competition's own — other one-line bounties use 180.
